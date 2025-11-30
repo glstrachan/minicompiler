@@ -23,12 +23,18 @@ fn main() {
 ```
 
 To build you must have cmake and LLVM installed.
+
+```
 mkdir build
 cd build
 cmake ..
 cmake --build .
+```
 
 You can run with an input file like this.
+
+```
 ./MiniCompiler test.mini
+```
 
 There is no error messages/handling so the input must conform to the language standard.
